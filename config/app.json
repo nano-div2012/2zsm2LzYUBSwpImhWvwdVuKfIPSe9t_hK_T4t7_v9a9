@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "EVO TOOLS",
+  "packageName": "com.renz.evo.tools",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "file_manager",
+    "wake_lock"
+  ]
 }
